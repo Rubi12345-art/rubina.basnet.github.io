@@ -1,0 +1,12 @@
+body{
+    color: black;
+    background-color: red;
+}
+p{
+    font-family: cursive;
+    border: 2 solid green;
+    border-radius: 12px;
+}
+h1{
+    font-size: 25px;
+}
